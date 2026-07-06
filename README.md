@@ -1,0 +1,1 @@
+A machine learning project that predicts a patient's endometriosis risk level (Low / Moderate / High) from clinical and lifestyle data, and returns personalized health suggestions based on the predicted risk.
